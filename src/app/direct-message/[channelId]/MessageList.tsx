@@ -38,7 +38,7 @@ const MessageList = async ({ channelId }: MessageListProps) => {
             className={`mt-2 px-3 py-2 border-2 border-gray-300 rounded-lg
               ${isClientFrom ? "bg-lime-200" : "bg-pink-200"}`}
           >
-            <p className="whitespace-pre-wrap">
+            <p className="whitespace-pre-wrap [overflow-wrap:anywhere]">
               {message.message}
             </p>
             <div>
